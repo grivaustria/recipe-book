@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Runs every quality gate and compares the results with scripts/gates-baseline.json.
 // A gate fails only on a regression: a new failing test (that also fails on a serial re-run), a red static gate,
 // or a higher audit count when the lockfile changed. Commands come from scripts/harness.config.json.

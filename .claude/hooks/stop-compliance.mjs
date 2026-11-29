@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Stop hook: runs the diff compliance check before the AI ends its turn, so violations surface before it says "done".
 // Exit 2 sends the violations back to the AI once; when the AI is already continuing because of this hook
 // (stop_hook_active), it lets the turn end to avoid a loop. Does nothing when there are no changes.

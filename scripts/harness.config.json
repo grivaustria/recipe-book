@@ -6,7 +6,7 @@
     "development"
   ],
   "runtime": {
-    "node": "<22>"
+    "node": "22"
   },
   "publicEnvPrefix": "VITE_",
   "gates": {

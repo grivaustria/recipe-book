@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // PostToolUse hook for Edit / Write / MultiEdit: formats the file the AI just changed with the project formatter
 // (harness.config.json → format.cmd, only for format.extensions). Never blocks: formatting problems are reported
 // to the AI on stderr but the hook always exits 0.

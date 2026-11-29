@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Doc-claim checker: re-runs the counts the docs quote and fails when they drift, turning "docs are claims" into a gate.
 //
 // Mark a claim in any Markdown file under docs/ai/, CLAUDE.md or self-improve.md like this:

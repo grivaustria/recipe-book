@@ -1,3 +1,4 @@
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Shared helpers for the harness scripts. No dependencies beyond Node itself (Node 18+).
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';

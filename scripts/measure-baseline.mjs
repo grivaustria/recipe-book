@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Measures the gates baseline: runs the full test suite several times, records the tests that failed in EVERY run
 // as knownFailures and those that failed in SOME runs as knownFlaky, plus the audit counts and the lockfile hash.
 // Prints the proposed baseline; writes scripts/gates-baseline.json only with --write.

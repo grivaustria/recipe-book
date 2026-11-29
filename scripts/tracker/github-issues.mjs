@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Reads and updates GitHub issues for the AI harness (github-issues skill), through the GitHub CLI (`gh`).
 //
 // Allowed: get, comment, set-state, assign, link-pr, link-commit. Nothing else (no create/delete, no labels,

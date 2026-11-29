@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // SessionStart hook: prints context the AI must read before any task (CLAUDE.md §10, Stage 1 Ground).
 // Its stdout is added to the session context. Never fails.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';

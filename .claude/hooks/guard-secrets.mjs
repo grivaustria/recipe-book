@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // PreToolUse hook for Read / Edit / Write / MultiEdit / NotebookEdit / Grep / Glob: blocks any secret path,
 // even when a permission rule would allow it. Exit 2 blocks the call; stderr is shown to the AI.
 import { basename } from 'node:path';

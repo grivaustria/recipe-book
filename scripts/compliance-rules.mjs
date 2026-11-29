@@ -1,3 +1,4 @@
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Core compliance rules, for any stack. IDs match the compliance-audit skill (§D, §E).
 // A rule module exports default (config) => ({ line: [...], file: [...], structural?: (path) => boolean }).
 //   line rule: { id, level: 'violation' | 'review', applies?(path), when?(ctx), re, skip?, msg }  — checked on added lines

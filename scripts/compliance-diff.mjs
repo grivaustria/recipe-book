@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Pre-commit compliance check: the linter plus the compliance-audit search checks, judged on lines ADDED in the diff
 // only (a new file counts in full), so existing debt never blocks and new code meets the rules from day one.
 // Rules come from the modules listed in scripts/harness.config.json → compliance.rules; their IDs match the

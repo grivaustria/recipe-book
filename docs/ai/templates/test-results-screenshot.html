@@ -23,7 +23,7 @@ th:first-child{width:40%}
 .pass{color:#15803d;font-weight:500}.fail{color:#b91c1c;font-weight:500}
 </style></head><body>
 <h1>{{Repo or side}} test results: {{branch}}</h1>
-<div class="meta">Commit {{shorthash}} ({{how it sits on the target, e.g. "rebased on <target> <hash>"}}) &middot; {{runner}} {{version}} &middot; {{runtime}} {{version}} &middot; {{OS}} &middot; {{yyyy-mm-dd}}</div>
+<div class="meta">Commit {{shorthash}} ({{how it sits on the target, e.g. "rebased on &lt;target&gt; &lt;hash&gt;"}}) &middot; {{runner}} {{version}} &middot; {{runtime}} {{version}} &middot; {{OS}} &middot; {{yyyy-mm-dd}}</div>
 <pre>{{test command}}
 {{exact summary lines the runner printed}}
   {{path/to/failing-file}}</pre>

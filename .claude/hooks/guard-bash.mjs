@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // PreToolUse hook for Bash / PowerShell: blocks commands the AI must never run, whatever the permission mode.
 // Exit 2 blocks the call; stderr is shown to the AI. The permission rules in .claude/settings.json are the first line;
 // this hook backs them up because a Read deny does not stop `cat .env` through a shell.

@@ -1,3 +1,4 @@
+/* eslint-disable -- AI harness file, owned by the kit: checked by the kit selftest, not by this project's ESLint config. */
 // Screenshots a filled-in test-results-screenshot.html (docs/ai/06-story-to-pr.md §9).
 // node docs/ai/templates/test-results-screenshot.cjs <path to @playwright/test> <filled .html> <output .png>
 // Run it from a worktree whose node_modules has @playwright/test, e.g.
