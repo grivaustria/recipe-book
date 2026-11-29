@@ -1,0 +1,18 @@
+{
+  "measuredOn": "docs/ai-harness @ 84b8ac3 (DIRTY TREE), 2026-11-29, Node 22.21.1, win32",
+  "rule": "A change may not add a test failure that is not in tests.knownFailures and that still fails on a serial re-run, and may not raise an audit count when it changes the lockfile. Remove entries as tests are fixed; never add entries to hide a new failure. Measure with `npm run baseline:measure` (at least 3 runs).",
+  "tests": {
+    "totalTests": 0,
+    "knownFailures": [],
+    "knownFlaky": [],
+    "flakyNote": "Documentation only: observed to fail in some full runs and pass in others. Flaky tests still get the serial re-run, so a real regression in one is caught."
+  },
+  "audit": {
+    "critical": 2,
+    "high": 12,
+    "moderate": 4,
+    "low": 0,
+    "lockfileSha256": "59ab2b9c93760c944148c7e07ab4edd0c428700a03936183f2e4f0a2e393472d",
+    "measured": "2026-11-29"
+  }
+}
