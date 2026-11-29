@@ -12,7 +12,11 @@
     "prettier:check": "prettier --check .",
     "preview": "vite preview",
     "format": "prettier --write .",
-    "ci:check": "npm run lint && npm run stylelint && npm run format && npm run prettier:check"
+    "ci:check": "npm run lint && npm run stylelint && npm run format && npm run prettier:check",
+    "check:all": "node scripts/check-all.mjs",
+    "check:compliance": "node scripts/compliance-diff.mjs",
+    "baseline:measure": "node scripts/measure-baseline.mjs",
+    "doc:claims": "node scripts/doc-claims.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

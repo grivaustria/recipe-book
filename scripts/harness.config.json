@@ -1,0 +1,79 @@
+{
+  "$comment": "AI harness settings for this repo. The installer pre-fills what it can detect; replace every <placeholder>. Read by scripts/*.mjs, scripts/tracker/* and .claude/hooks/*.",
+  "project": "recipe-book",
+  "baseBranch": "development",
+  "protectedBranches": [
+    "development"
+  ],
+  "runtime": {
+    "node": "<22>"
+  },
+  "publicEnvPrefix": "VITE_",
+  "gates": {
+    "static": [
+      {
+        "name": "lint",
+        "cmd": "npm run lint"
+      },
+      {
+        "name": "format",
+        "cmd": "npm run prettier:check"
+      }
+    ],
+    "tests": {
+      "runner": "none",
+      "extraArgs": []
+    },
+    "audit": {
+      "kind": "npm",
+      "lockfile": "package-lock.json"
+    }
+  },
+  "compliance": {
+    "sourceDirs": [
+      "src/"
+    ],
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".mjs",
+      ".css"
+    ],
+    "maxLines": 500,
+    "todoTeams": [
+      "<backend>"
+    ],
+    "lint": "eslint",
+    "rules": [
+      "scripts/compliance-rules.mjs"
+    ]
+  },
+  "format": {
+    "cmd": "npx prettier --write",
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".json",
+      ".css",
+      ".md"
+    ]
+  },
+  "tracker": {
+    "kind": "github",
+    "github": {
+      "repo": "grivaustria/recipe-book"
+    },
+    "ado": {
+      "organization": "<org>",
+      "project": "<project>",
+      "repos": [
+        "<repo>"
+      ],
+      "patFile": ".harness-secrets/ado.env"
+    }
+  }
+}
