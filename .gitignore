@@ -31,6 +31,7 @@ dist-ssr
 .harness-secrets/
 reports/
 .claude/settings.local.json
+*.harness-new
 
 # --- local developer tooling (kept out of the repository) ---
 .claude/
