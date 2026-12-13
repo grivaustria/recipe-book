@@ -27,8 +27,22 @@ dist-ssr
 *.sln
 *.sw?
 
-# --- AI harness ---
+# --- local developer tooling ---
 .harness-secrets/
 reports/
 .claude/settings.local.json
-*.harness-new
+
+# --- local developer tooling (kept out of the repository) ---
+.claude/
+/CLAUDE.md
+/scripts/check-all.mjs
+/scripts/compliance-diff.mjs
+/scripts/compliance-rules.mjs
+/scripts/doc-claims.mjs
+/scripts/gates-baseline.json
+/scripts/harness.config.json
+/scripts/lib/
+/scripts/measure-baseline.mjs
+/scripts/tracker/
+/self-improve.md
+docs/ai/

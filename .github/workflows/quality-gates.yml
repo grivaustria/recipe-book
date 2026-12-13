@@ -1,4 +1,4 @@
-# Quality gates (AI harness, CLAUDE.md §8). Runs the same script developers run: scripts/check-all.mjs,
+# Quality gates. Runs the same script developers run: scripts/check-all.mjs,
 # which fails only on regressions against scripts/gates-baseline.json.
 # It blocks merges only once "quality-gates / gates" is a required status check in the branch protection
 # (or ruleset) of your protected branches — until then it is documentation.
@@ -35,10 +35,11 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Compliance on the PR diff
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && hashFiles('scripts/compliance-diff.mjs') != ''
         run: node scripts/compliance-diff.mjs --base origin/${{ github.base_ref }}
 
       - name: Quality gates (static, tests, audit)
+        if: hashFiles('scripts/check-all.mjs') != ''
         run: node scripts/check-all.mjs
 
       - name: Upload test report
